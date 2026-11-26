@@ -6,7 +6,7 @@ Alacritty,     alacritty,                                                    uti
 Kitty,         kitty,                                                        utilities-terminal
 Handoff > FF,  ~/.local/bin/handoff.sh,                                      go-jump
 Discord,       discord,                                                      discord
-Telegram,      /home/aaa/store/Applications/Telegram/Telegram,               telegram
+Telegram,      /home/aaa/store/Applications/Telegram_Desktop-x86_64.AppImage,telegram
 QOwnNotes,     ~/store/Applications/QOwnNotes-x86_64.AppImage,               accessories-text-editor
 Wifi Connect,  nm-connection-editor,                                         network-wired
 Battery +Time, ~/.local/bin/mnu-qemu-battery+time.sh,                        battery-full
