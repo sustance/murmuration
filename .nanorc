@@ -1,0 +1,10 @@
+set linenumbers
+set tabsize 4
+set tabstospaces
+set autoindent
+set softwrap
+set atblanks
+set mouse
+set indicator
+set positionlog
+set constantshow
