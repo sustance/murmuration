@@ -9,8 +9,16 @@
 # ==========================================
 echo "[$(date)] Running common commands..."
 
+# Following to ~
+curl https://raw.githubusercontent.com/sustance/murmuration/refs/heads/main/.nanorc -o /home/$(id -un)/.local/bin/starling.py
+/home/$(id -un)/.nanorc
+echo "Done .nanorc"
+
+
 # Following to .local/bin/
 
+
+# Following to .local/bin/
 curl https://raw.githubusercontent.com/sustance/murmuration/refs/heads/main/starling.py -o /home/$(id -un)/.local/bin/starling.py
 /home/$(id -un)/.local/bin/starling.py
 echo "Done starling.py"
