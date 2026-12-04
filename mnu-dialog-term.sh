@@ -13,11 +13,10 @@ while true; do
     "YT-DLP"          "Yt-dlp, video" \
     "BTM"             "Btm, Sys info" \
     "SHEETS_CSV"      "Cli spreadsheet" \
-    "NEOMUTT"         "Open Gmail" \
+    "EMAIL_NEOMUTT"   "Open Gmail" \
     "OPEN_BB"         "Open Bloomberg" \
     "GLOOMBERB"       "Gloomberb" \
     "W3M_COOKIE"      "With  cookies" \
-    "NEOMUTT"         "Open email" \
     "BRIGHT_SLIDER"   "Brightness" \
     "POWER_CHG_100"   "Batt charge 100%" \
     "POWER_RESET"     "Batt chg default" \
@@ -79,7 +78,7 @@ while true; do
             xfce4-terminal --hold -e "/usr/bin/w3m -s -cookie -N"
             ;;
         
-         NEOMUTT)
+        EMAIL_NEOMUTT)
             xfce4-terminal --hold -e "neomutt"
             ;;
 
